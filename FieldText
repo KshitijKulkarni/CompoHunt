@@ -1,0 +1,8 @@
+[
+    Field(name=Link, text=BoardText(value=https://www.lioncircuits.com/parts/SKPMBHE010 , position=Vector2(185325000, 71050000), layer=BL_F_Fab), layer=BL_F_Fab), 
+    BoardText(value=${REFERENCE}, position=Vector2(185325000, 71050000), layer=BL_F_Fab), 
+    Field(name=Reference, text=BoardText(value=S44, position=Vector2(185325000, 71050000), layer=BL_F_SilkS), layer=BL_F_SilkS), 
+    Field(name=Value, text=BoardText(value=DEL, position=Vector2(185325000, 71050000), layer=BL_F_SilkS), layer=BL_F_SilkS), 
+    Field(name=Datasheet, text=BoardText(value=, position=Vector2(185325000, 71050000), layer=BL_F_Fab), layer=BL_F_Fab), 
+    Field(name=Description, text=BoardText(value=Push button switch, normally open, two pins, 45° tilted, position=Vector2(185325000, 71050000), layer=BL_F_Fab), layer=BL_F_Fab)
+]

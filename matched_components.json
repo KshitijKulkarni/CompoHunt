@@ -1,0 +1,42 @@
+[
+    {
+        "id": "547d270e-6fc0-4d80-a111-9a40e1bb5791",
+        "reference": "R1",
+        "value": "3.3k",
+        "Power": "Any",
+        "Tol": "Any",
+        "Desired Package": "0603",
+        "Package": "0603",
+        "MPN": "AC0603JR-073K3L",
+        "Link to webpage": "https://www.lioncircuits.com/parts/AC0603JR-073K3L",
+        "Link to datasheet": "https://prod-parts-data.s3.amazonaws.com/AC0603JR-073K3L/datasheet/1_AC0603JR-073K3L-Yageo-datasheet-12512238.pdf",
+        "Description": "Res Thick Film 0603 3.3K Ohm 5% 1/10W \u00b1100ppm/\u00b0C Molded SMD Paper T/R"
+    },
+    {
+        "id": "af5623c1-7676-4fa2-88a3-48e85f069440",
+        "reference": "C1",
+        "value": "1uF",
+        "Power": "Any",
+        "Tol": "Any",
+        "Capacitor Type": "Ceramic",
+        "Desired Package": "0603",
+        "Package": "0603",
+        "MPN": "CL10A105KB8NNNC",
+        "Link to webpage": "https://www.lioncircuits.com/parts/CL10A105KB8NNNC",
+        "Link to datasheet": "https://prod-parts-data.s3.amazonaws.com/CL10A105KB8NNNC/datasheet/1_CL10A105KB8NNNC-Samsung-Electro-Mechanics-datasheet-136031745.pdf",
+        "Description": "Ceramic capacitor SMD-0603 1000nF/50V X5R# K +-10%, Samsung, RoHS"
+    },
+    {
+        "id": "de81e985-2dd9-4590-9fb5-6949ee502f27",
+        "reference": "D1",
+        "value": "PMEG060V050EPD",
+        "Power": "Any",
+        "Tol": "Any",
+        "Desired Package": "0603",
+        "Package": "",
+        "MPN": "",
+        "Link to webpage": "",
+        "Link to datasheet": "",
+        "Description": "No inventory match."
+    }
+]

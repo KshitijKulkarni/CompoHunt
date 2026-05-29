@@ -1,0 +1,1561 @@
+{
+    "status": "ok",
+    "results": {
+        "success": true,
+        "total_results": 187,
+        "results": [
+            {
+                "mpn": "0805B102K101CT",
+                "description": "0805 1000 pF 100 V \u00b110% Tolerance X7R SMT Multilayer Ceramic Capacitor",
+                "isLcPart": false,
+                "best_image": "https://prod-parts-data.s3.amazonaws.com/0805B102K101CT/images/1_Walsin-Technologies-0805B102K101CT.jpg",
+                "datasheet": "https://prod-parts-data.s3.amazonaws.com/0805B102K101CT/datasheet/1_0805B102K101CT-Walsin-Technologies-datasheet-182139181.pdf",
+                "manufacturer": "Walsin Technologies",
+                "price": 1.11,
+                "stock": true,
+                "lead_time": 10,
+                "moq": 10
+            },
+            {
+                "mpn": "CL21B102KBANNNC",
+                "description": "Multilayer Ceramic Capacitor 1000 Pf 50 V \u00bd 10% X7R 0805 [2012 Metric]",
+                "isLcPart": false,
+                "best_image": "https://prod-parts-data.s3.amazonaws.com/CL21B102KBANNNC/images/1_Samsung-Electro-Mechanics-CL21B102KBANNNC.jpg",
+                "datasheet": "https://prod-parts-data.s3.amazonaws.com/CL21B102KBANNNC/datasheet/1_CL21B102KBANNNC-Samsung-Electro-Mechanics-datasheet-136482472.pdf",
+                "manufacturer": "Samsung Electro-Mechanics",
+                "price": 1.25,
+                "stock": true,
+                "lead_time": 10,
+                "moq": 10
+            },
+            {
+                "mpn": "0805B102K201CT",
+                "description": "Ceramic Capacitor, Multilayer, Ceramic, 200V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.001uF, Surface Mount, 0805",
+                "isLcPart": false,
+                "best_image": "https://prod-parts-data.s3.amazonaws.com/0805B102K201CT/images/1_Walsin-Technologies-0805B102K201CT.jpg",
+                "datasheet": "https://prod-parts-data.s3.amazonaws.com/0805B102K201CT/datasheet/1_0805B102K201CT-Walsin-Technologies-datasheet-182139197.pdf",
+                "manufacturer": "Walsin Technologies",
+                "price": 1.31,
+                "stock": true,
+                "lead_time": 10,
+                "moq": 9
+            },
+            {
+                "mpn": "MC0805B102M500CT",
+                "description": "Cap Ceramic 1000pF 50V X7R 20% SMD 0805 85\u00b0C Paper T/R",
+                "isLcPart": false,
+                "best_image": "https://prod-parts-data.s3.amazonaws.com/MC0805B102M500CT/images/1_Multicomp-MC0805B102M500CT.jpg",
+                "datasheet": "https://prod-parts-data.s3.amazonaws.com/MC0805B102M500CT/datasheet/1_MC0805B102M500CT-Multicomp-datasheet-8445804.pdf",
+                "manufacturer": "Multicomp",
+                "price": 1.37,
+                "stock": true,
+                "lead_time": 10,
+                "moq": 41
+            },
+            {
+                "mpn": "CL21B102KCANNNC",
+                "description": "Multilayer Ceramic Capacitor, 1000 pF, 100 V, \u00b1 10%, X7R, 0805 [2012 Metric]",
+                "isLcPart": false,
+                "best_image": "https://prod-parts-data.s3.amazonaws.com/CL21B102KCANNNC/images/1_Samsung-CL21B102KCANNNC.jpg",
+                "datasheet": "https://prod-parts-data.s3.amazonaws.com/CL21B102KCANNNC/datasheet/1_CL21B102KCANNNC-Samsung-Electro-Mechanics-datasheet-136482476.pdf",
+                "manufacturer": "Samsung Electro-Mechanics",
+                "price": 1.39,
+                "stock": true,
+                "lead_time": 10,
+                "moq": 10
+            },
+            {
+                "mpn": "C0805C102J5GACTU",
+                "description": "Multilayer Ceramic Capacitor, 1000 pF, 50 V, \u00ef\u00bf\u00bd 5%, C0G (NP0), 0805 [2012 Metric]",
+                "isLcPart": false,
+                "best_image": "https://prod-parts-data.s3.amazonaws.com/C0805C102J5GACTU/images/1_Kemet-C0805C102J5GACTU.jpg",
+                "datasheet": "https://prod-parts-data.s3.amazonaws.com/C0805C102J5GACTU/datasheet/1_C0805C102J5GACTU-KEMET-datasheet-68331921.pdf",
+                "manufacturer": "KEMET",
+                "price": 1.4,
+                "stock": true,
+                "lead_time": 10,
+                "moq": 11
+            },
+            {
+                "mpn": "C0805C102J5RACTU",
+                "description": "Capacitor; Ceramic; Cap; 1000pF; Tol+5%; SMT; Vol-Rtg 50V; X7R; TR | KEMET C0805C102J5RACTU",
+                "isLcPart": false,
+                "best_image": "https://prod-parts-data.s3.amazonaws.com/C0805C102J5RACTU/images/1_Kemet-C0805C102J5RACTU.jpg",
+                "datasheet": "https://prod-parts-data.s3.amazonaws.com/C0805C102J5RACTU/datasheet/1_C0805C102J5RACTU-KEMET-datasheet-178445679.pdf",
+                "manufacturer": "KEMET",
+                "price": 1.46,
+                "stock": true,
+                "lead_time": 10,
+                "moq": 8
+            },
+            {
+                "mpn": "08055C102KAT2A",
+                "description": "Cap Ceramic 0.001uF 50V X7R 10% SMD 0805 125\u00b0C Paper T/R",
+                "isLcPart": false,
+                "best_image": "https://prod-parts-data.s3.amazonaws.com/08055C102KAT2A/images/1_AVX-08055C102KAT2A..jpg",
+                "datasheet": "https://prod-parts-data.s3.amazonaws.com/08055C102KAT2A/datasheet/1_08055C102KAT2A-KYOCERA-AVX-datasheet-156093841.pdf",
+                "manufacturer": "AVX",
+                "price": 1.63,
+                "stock": true,
+                "lead_time": 10,
+                "moq": 10
+            },
+            {
+                "mpn": "0805N102J500CT",
+                "description": "0805 1 nF 50 V \u00b15% Tolerance C0G/NP0 Multilayer Ceramic Chip Capacitor",
+                "isLcPart": false,
+                "best_image": "https://prod-parts-data.s3.amazonaws.com/0805N102J500CT/images/1_Walsin-Technologies-0805N102J500CT.jpg",
+                "datasheet": "https://prod-parts-data.s3.amazonaws.com/0805N102J500CT/datasheet/1_0805N102J500CT-Walsin-Technologies-datasheet-182139181.pdf",
+                "manufacturer": "Walsin Technologies",
+                "price": 1.66,
+                "stock": true,
+                "lead_time": 10,
+                "moq": 10
+            },
+            {
+                "mpn": "08055C102KAT4A",
+                "description": "SMD Multilayer Ceramic Capacitor, 1000 pF, 50 V, 0805 [2012 Metric], \u00ef\u00bf\u00bd 10%, X7R",
+                "isLcPart": false,
+                "best_image": "https://prod-parts-data.s3.amazonaws.com/08055C102KAT4A/images/1_AVX-08055C102KAT4A..jpg",
+                "datasheet": "https://prod-parts-data.s3.amazonaws.com/08055C102KAT4A/datasheet/1_08055C102KAT4A-KYOCERA-AVX-datasheet-170560559.pdf",
+                "manufacturer": "AVX",
+                "price": 1.67,
+                "stock": true,
+                "lead_time": 10,
+                "moq": 10
+            }
+        ],
+        "filters": [
+            {
+                "id": null,
+                "shortname": "manufacturer",
+                "name": "Manufacturer",
+                "buckets": []
+            },
+            {
+                "id": 548,
+                "shortname": "capacitance",
+                "name": "Capacitance",
+                "buckets": [
+                    {
+                        "key": "10 \u00b5F",
+                        "count": 284,
+                        "selected": false
+                    },
+                    {
+                        "key": "4.7 \u00b5F",
+                        "count": 279,
+                        "selected": false
+                    },
+                    {
+                        "key": "100 nF",
+                        "count": 270,
+                        "selected": false
+                    },
+                    {
+                        "key": "1 \u00b5F",
+                        "count": 265,
+                        "selected": false
+                    },
+                    {
+                        "key": "12 pF",
+                        "count": 259,
+                        "selected": false
+                    },
+                    {
+                        "key": "39 pF",
+                        "count": 233,
+                        "selected": false
+                    },
+                    {
+                        "key": "75 pF",
+                        "count": 221,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.2 \u00b5F",
+                        "count": 209,
+                        "selected": false
+                    },
+                    {
+                        "key": "18 pF",
+                        "count": 207,
+                        "selected": false
+                    },
+                    {
+                        "key": "10 nF",
+                        "count": 200,
+                        "selected": false
+                    },
+                    {
+                        "key": "18 nF",
+                        "count": 195,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.3 nF",
+                        "count": 194,
+                        "selected": false
+                    },
+                    {
+                        "key": "22 pF",
+                        "count": 193,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.5 nF",
+                        "count": 190,
+                        "selected": false
+                    },
+                    {
+                        "key": "33 pF",
+                        "count": 188,
+                        "selected": false
+                    },
+                    {
+                        "key": "1 nF",
+                        "count": 187,
+                        "selected": false
+                    },
+                    {
+                        "key": "47 pF",
+                        "count": 184,
+                        "selected": false
+                    },
+                    {
+                        "key": "560 pF",
+                        "count": 183,
+                        "selected": false
+                    },
+                    {
+                        "key": "470 pF",
+                        "count": 179,
+                        "selected": false
+                    },
+                    {
+                        "key": "470 nF",
+                        "count": 178,
+                        "selected": false
+                    },
+                    {
+                        "key": "680 pF",
+                        "count": 178,
+                        "selected": false
+                    },
+                    {
+                        "key": "180 pF",
+                        "count": 177,
+                        "selected": false
+                    },
+                    {
+                        "key": "12 nF",
+                        "count": 175,
+                        "selected": false
+                    },
+                    {
+                        "key": "220 nF",
+                        "count": 175,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.2 nF",
+                        "count": 174,
+                        "selected": false
+                    },
+                    {
+                        "key": "100 pF",
+                        "count": 174,
+                        "selected": false
+                    },
+                    {
+                        "key": "27 pF",
+                        "count": 171,
+                        "selected": false
+                    },
+                    {
+                        "key": "820 pF",
+                        "count": 169,
+                        "selected": false
+                    },
+                    {
+                        "key": "15 pF",
+                        "count": 166,
+                        "selected": false
+                    },
+                    {
+                        "key": "4.7 nF",
+                        "count": 166,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.9 nF",
+                        "count": 164,
+                        "selected": false
+                    },
+                    {
+                        "key": "47 nF",
+                        "count": 164,
+                        "selected": false
+                    },
+                    {
+                        "key": "330 pF",
+                        "count": 163,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.7 nF",
+                        "count": 162,
+                        "selected": false
+                    },
+                    {
+                        "key": "10 pF",
+                        "count": 157,
+                        "selected": false
+                    },
+                    {
+                        "key": "5.6 nF",
+                        "count": 154,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.8 nF",
+                        "count": 153,
+                        "selected": false
+                    },
+                    {
+                        "key": "220 pF",
+                        "count": 151,
+                        "selected": false
+                    },
+                    {
+                        "key": "6.8 pF",
+                        "count": 151,
+                        "selected": false
+                    },
+                    {
+                        "key": "150 pF",
+                        "count": 149,
+                        "selected": false
+                    },
+                    {
+                        "key": "390 pF",
+                        "count": 148,
+                        "selected": false
+                    },
+                    {
+                        "key": "6.8 nF",
+                        "count": 148,
+                        "selected": false
+                    },
+                    {
+                        "key": "8.2 nF",
+                        "count": 148,
+                        "selected": false
+                    },
+                    {
+                        "key": "22 nF",
+                        "count": 146,
+                        "selected": false
+                    },
+                    {
+                        "key": "56 pF",
+                        "count": 146,
+                        "selected": false
+                    },
+                    {
+                        "key": "4.7 pF",
+                        "count": 144,
+                        "selected": false
+                    },
+                    {
+                        "key": "68 pF",
+                        "count": 143,
+                        "selected": false
+                    },
+                    {
+                        "key": "270 pF",
+                        "count": 142,
+                        "selected": false
+                    },
+                    {
+                        "key": "330 nF",
+                        "count": 142,
+                        "selected": false
+                    },
+                    {
+                        "key": "15 nF",
+                        "count": 141,
+                        "selected": false
+                    },
+                    {
+                        "key": "33 nF",
+                        "count": 136,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.2 nF",
+                        "count": 130,
+                        "selected": false
+                    },
+                    {
+                        "key": "680 nF",
+                        "count": 128,
+                        "selected": false
+                    },
+                    {
+                        "key": "27 nF",
+                        "count": 127,
+                        "selected": false
+                    },
+                    {
+                        "key": "68 nF",
+                        "count": 123,
+                        "selected": false
+                    },
+                    {
+                        "key": "120 pF",
+                        "count": 121,
+                        "selected": false
+                    },
+                    {
+                        "key": "82 pF",
+                        "count": 120,
+                        "selected": false
+                    },
+                    {
+                        "key": "56 nF",
+                        "count": 118,
+                        "selected": false
+                    },
+                    {
+                        "key": "150 nF",
+                        "count": 114,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.9 pF",
+                        "count": 113,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.5 pF",
+                        "count": 111,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.3 pF",
+                        "count": 110,
+                        "selected": false
+                    },
+                    {
+                        "key": "22 \u00b5F",
+                        "count": 109,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.2 pF",
+                        "count": 104,
+                        "selected": false
+                    },
+                    {
+                        "key": "5.6 pF",
+                        "count": 104,
+                        "selected": false
+                    },
+                    {
+                        "key": "20 pF",
+                        "count": 102,
+                        "selected": false
+                    },
+                    {
+                        "key": "39 nF",
+                        "count": 101,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.2 pF",
+                        "count": 100,
+                        "selected": false
+                    },
+                    {
+                        "key": "500 fF",
+                        "count": 100,
+                        "selected": false
+                    },
+                    {
+                        "key": "8.2 pF",
+                        "count": 100,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.8 pF",
+                        "count": 96,
+                        "selected": false
+                    },
+                    {
+                        "key": "43 pF",
+                        "count": 94,
+                        "selected": false
+                    },
+                    {
+                        "key": "110 pF",
+                        "count": 88,
+                        "selected": false
+                    },
+                    {
+                        "key": "120 nF",
+                        "count": 88,
+                        "selected": false
+                    },
+                    {
+                        "key": "36 pF",
+                        "count": 86,
+                        "selected": false
+                    },
+                    {
+                        "key": "300 pF",
+                        "count": 82,
+                        "selected": false
+                    },
+                    {
+                        "key": "13 pF",
+                        "count": 81,
+                        "selected": false
+                    },
+                    {
+                        "key": "180 nF",
+                        "count": 81,
+                        "selected": false
+                    },
+                    {
+                        "key": "51 pF",
+                        "count": 81,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.7 pF",
+                        "count": 80,
+                        "selected": false
+                    },
+                    {
+                        "key": "5.1 pF",
+                        "count": 79,
+                        "selected": false
+                    },
+                    {
+                        "key": "11 pF",
+                        "count": 78,
+                        "selected": false
+                    },
+                    {
+                        "key": "240 pF",
+                        "count": 77,
+                        "selected": false
+                    },
+                    {
+                        "key": "130 pF",
+                        "count": 70,
+                        "selected": false
+                    },
+                    {
+                        "key": "24 pF",
+                        "count": 70,
+                        "selected": false
+                    },
+                    {
+                        "key": "430 pF",
+                        "count": 69,
+                        "selected": false
+                    },
+                    {
+                        "key": "82 nF",
+                        "count": 69,
+                        "selected": false
+                    },
+                    {
+                        "key": "1 pF",
+                        "count": 68,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.6 nF",
+                        "count": 66,
+                        "selected": false
+                    },
+                    {
+                        "key": "30 pF",
+                        "count": 66,
+                        "selected": false
+                    },
+                    {
+                        "key": "16 pF",
+                        "count": 65,
+                        "selected": false
+                    },
+                    {
+                        "key": "200 pF",
+                        "count": 65,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.6 pF",
+                        "count": 64,
+                        "selected": false
+                    },
+                    {
+                        "key": "390 nF",
+                        "count": 63,
+                        "selected": false
+                    },
+                    {
+                        "key": "91 pF",
+                        "count": 63,
+                        "selected": false
+                    },
+                    {
+                        "key": "160 pF",
+                        "count": 61,
+                        "selected": false
+                    },
+                    {
+                        "key": "270 nF",
+                        "count": 61,
+                        "selected": false
+                    },
+                    {
+                        "key": "4.3 pF",
+                        "count": 60,
+                        "selected": false
+                    },
+                    {
+                        "key": "750 fF",
+                        "count": 59,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.6 pF",
+                        "count": 56,
+                        "selected": false
+                    },
+                    {
+                        "key": "6.2 pF",
+                        "count": 56,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.1 pF",
+                        "count": 55,
+                        "selected": false
+                    },
+                    {
+                        "key": "2 pF",
+                        "count": 55,
+                        "selected": false
+                    },
+                    {
+                        "key": "3 pF",
+                        "count": 55,
+                        "selected": false
+                    },
+                    {
+                        "key": "7.5 pF",
+                        "count": 55,
+                        "selected": false
+                    },
+                    {
+                        "key": "9.1 pF",
+                        "count": 54,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.1 nF",
+                        "count": 51,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.3 pF",
+                        "count": 49,
+                        "selected": false
+                    },
+                    {
+                        "key": "6.2 nF",
+                        "count": 48,
+                        "selected": false
+                    },
+                    {
+                        "key": "360 pF",
+                        "count": 47,
+                        "selected": false
+                    },
+                    {
+                        "key": "47 \u00b5F",
+                        "count": 47,
+                        "selected": false
+                    },
+                    {
+                        "key": "3 nF",
+                        "count": 46,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.3 \u00b5F",
+                        "count": 46,
+                        "selected": false
+                    },
+                    {
+                        "key": "560 nF",
+                        "count": 46,
+                        "selected": false
+                    },
+                    {
+                        "key": "4.3 nF",
+                        "count": 41,
+                        "selected": false
+                    },
+                    {
+                        "key": "2 nF",
+                        "count": 40,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.4 nF",
+                        "count": 40,
+                        "selected": false
+                    },
+                    {
+                        "key": "7.5 nF",
+                        "count": 38,
+                        "selected": false
+                    },
+                    {
+                        "key": "750 pF",
+                        "count": 37,
+                        "selected": false
+                    },
+                    {
+                        "key": "820 nF",
+                        "count": 37,
+                        "selected": false
+                    },
+                    {
+                        "key": "9.1 nF",
+                        "count": 29,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.5 \u00b5F",
+                        "count": 28,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.7 pF",
+                        "count": 28,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.6 nF",
+                        "count": 26,
+                        "selected": false
+                    },
+                    {
+                        "key": "5.1 nF",
+                        "count": 26,
+                        "selected": false
+                    },
+                    {
+                        "key": "62 pF",
+                        "count": 24,
+                        "selected": false
+                    },
+                    {
+                        "key": "700 fF",
+                        "count": 24,
+                        "selected": false
+                    },
+                    {
+                        "key": "510 pF",
+                        "count": 23,
+                        "selected": false
+                    },
+                    {
+                        "key": "5 pF",
+                        "count": 21,
+                        "selected": false
+                    },
+                    {
+                        "key": "5.2 nF",
+                        "count": 21,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.5 pF",
+                        "count": 20,
+                        "selected": false
+                    },
+                    {
+                        "key": "7 pF",
+                        "count": 19,
+                        "selected": false
+                    },
+                    {
+                        "key": "300 fF",
+                        "count": 18,
+                        "selected": false
+                    },
+                    {
+                        "key": "5.5 pF",
+                        "count": 18,
+                        "selected": false
+                    },
+                    {
+                        "key": "6 pF",
+                        "count": 18,
+                        "selected": false
+                    },
+                    {
+                        "key": "6.6 pF",
+                        "count": 18,
+                        "selected": false
+                    },
+                    {
+                        "key": "4 pF",
+                        "count": 17,
+                        "selected": false
+                    },
+                    {
+                        "key": "5.3 pF",
+                        "count": 17,
+                        "selected": false
+                    },
+                    {
+                        "key": "5.9 pF",
+                        "count": 17,
+                        "selected": false
+                    },
+                    {
+                        "key": "6.1 pF",
+                        "count": 17,
+                        "selected": false
+                    },
+                    {
+                        "key": "600 fF",
+                        "count": 17,
+                        "selected": false
+                    },
+                    {
+                        "key": "8 pF",
+                        "count": 17,
+                        "selected": false
+                    },
+                    {
+                        "key": "8.7 pF",
+                        "count": 17,
+                        "selected": false
+                    },
+                    {
+                        "key": "6.7 pF",
+                        "count": 16,
+                        "selected": false
+                    },
+                    {
+                        "key": "9 pF",
+                        "count": 16,
+                        "selected": false
+                    },
+                    {
+                        "key": "9.7 pF",
+                        "count": 16,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.9 pF",
+                        "count": 15,
+                        "selected": false
+                    },
+                    {
+                        "key": "4.1 pF",
+                        "count": 15,
+                        "selected": false
+                    },
+                    {
+                        "key": "4.4 pF",
+                        "count": 15,
+                        "selected": false
+                    },
+                    {
+                        "key": "6.5 pF",
+                        "count": 15,
+                        "selected": false
+                    },
+                    {
+                        "key": "7.4 pF",
+                        "count": 15,
+                        "selected": false
+                    },
+                    {
+                        "key": "800 fF",
+                        "count": 15,
+                        "selected": false
+                    },
+                    {
+                        "key": "900 fF",
+                        "count": 15,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.8 pF",
+                        "count": 14,
+                        "selected": false
+                    },
+                    {
+                        "key": "4.6 pF",
+                        "count": 14,
+                        "selected": false
+                    },
+                    {
+                        "key": "5.2 pF",
+                        "count": 14,
+                        "selected": false
+                    },
+                    {
+                        "key": "5.7 pF",
+                        "count": 14,
+                        "selected": false
+                    },
+                    {
+                        "key": "5.8 pF",
+                        "count": 14,
+                        "selected": false
+                    },
+                    {
+                        "key": "6.4 pF",
+                        "count": 14,
+                        "selected": false
+                    },
+                    {
+                        "key": "7.7 pF",
+                        "count": 14,
+                        "selected": false
+                    },
+                    {
+                        "key": "4.5 pF",
+                        "count": 13,
+                        "selected": false
+                    },
+                    {
+                        "key": "4.8 pF",
+                        "count": 13,
+                        "selected": false
+                    },
+                    {
+                        "key": "5.4 pF",
+                        "count": 13,
+                        "selected": false
+                    },
+                    {
+                        "key": "9.5 pF",
+                        "count": 13,
+                        "selected": false
+                    },
+                    {
+                        "key": "4.9 pF",
+                        "count": 12,
+                        "selected": false
+                    },
+                    {
+                        "key": "8.4 pF",
+                        "count": 12,
+                        "selected": false
+                    },
+                    {
+                        "key": "8.5 pF",
+                        "count": 12,
+                        "selected": false
+                    },
+                    {
+                        "key": "9.2 pF",
+                        "count": 12,
+                        "selected": false
+                    },
+                    {
+                        "key": "9.4 pF",
+                        "count": 12,
+                        "selected": false
+                    },
+                    {
+                        "key": "9.8 pF",
+                        "count": 12,
+                        "selected": false
+                    },
+                    {
+                        "key": "910 pF",
+                        "count": 12,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.2 \u00b5F",
+                        "count": 11,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.4 pF",
+                        "count": 11,
+                        "selected": false
+                    },
+                    {
+                        "key": "100 \u00b5F",
+                        "count": 11,
+                        "selected": false
+                    },
+                    {
+                        "key": "6.8 \u00b5F",
+                        "count": 11,
+                        "selected": false
+                    },
+                    {
+                        "key": "7.8 pF",
+                        "count": 11,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.1 pF",
+                        "count": 10,
+                        "selected": false
+                    },
+                    {
+                        "key": "7.3 pF",
+                        "count": 10,
+                        "selected": false
+                    },
+                    {
+                        "key": "8.8 pF",
+                        "count": 10,
+                        "selected": false
+                    },
+                    {
+                        "key": "4.2 pF",
+                        "count": 9,
+                        "selected": false
+                    },
+                    {
+                        "key": "7.1 pF",
+                        "count": 9,
+                        "selected": false
+                    },
+                    {
+                        "key": "9.6 pF",
+                        "count": 9,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.1 pF",
+                        "count": 8,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.8 pF",
+                        "count": 8,
+                        "selected": false
+                    },
+                    {
+                        "key": "400 fF",
+                        "count": 8,
+                        "selected": false
+                    },
+                    {
+                        "key": "6.9 pF",
+                        "count": 8,
+                        "selected": false
+                    },
+                    {
+                        "key": "7.2 pF",
+                        "count": 8,
+                        "selected": false
+                    },
+                    {
+                        "key": "7.9 pF",
+                        "count": 8,
+                        "selected": false
+                    },
+                    {
+                        "key": "9.3 pF",
+                        "count": 8,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.8 \u00b5F",
+                        "count": 7,
+                        "selected": false
+                    },
+                    {
+                        "key": "200 fF",
+                        "count": 7,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.5 pF",
+                        "count": 7,
+                        "selected": false
+                    },
+                    {
+                        "key": "8.1 pF",
+                        "count": 7,
+                        "selected": false
+                    },
+                    {
+                        "key": "15 \u00b5F",
+                        "count": 6,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.4 pF",
+                        "count": 6,
+                        "selected": false
+                    },
+                    {
+                        "key": "6.3 pF",
+                        "count": 6,
+                        "selected": false
+                    },
+                    {
+                        "key": "8.6 pF",
+                        "count": 6,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.3 nF",
+                        "count": 4,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.6 pF",
+                        "count": 4,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.9 pF",
+                        "count": 4,
+                        "selected": false
+                    },
+                    {
+                        "key": "20 nF",
+                        "count": 4,
+                        "selected": false
+                    },
+                    {
+                        "key": "33 \u00b5F",
+                        "count": 4,
+                        "selected": false
+                    },
+                    {
+                        "key": "9.9 pF",
+                        "count": 4,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.4 pF",
+                        "count": 3,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.7 pF",
+                        "count": 3,
+                        "selected": false
+                    },
+                    {
+                        "key": "8.9 pF",
+                        "count": 3,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.3 pF",
+                        "count": 2,
+                        "selected": false
+                    },
+                    {
+                        "key": "3.2 pF",
+                        "count": 2,
+                        "selected": false
+                    },
+                    {
+                        "key": "470 fF",
+                        "count": 2,
+                        "selected": false
+                    },
+                    {
+                        "key": "7.6 pF",
+                        "count": 2,
+                        "selected": false
+                    },
+                    {
+                        "key": "100 fF",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "136 pF",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "2.7 \u00b5F",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "24 nF",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "25 pF",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "50 pF",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "560 fF",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "570 pF",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "680 fF",
+                        "count": 1,
+                        "selected": false
+                    }
+                ]
+            },
+            {
+                "id": 323,
+                "shortname": "voltagerating_dc_",
+                "name": "Voltage Rating (DC)",
+                "buckets": [
+                    {
+                        "key": "50 V",
+                        "count": 70,
+                        "selected": false
+                    },
+                    {
+                        "key": "100 V",
+                        "count": 49,
+                        "selected": false
+                    },
+                    {
+                        "key": "250 V",
+                        "count": 14,
+                        "selected": false
+                    },
+                    {
+                        "key": "200 V",
+                        "count": 12,
+                        "selected": false
+                    },
+                    {
+                        "key": "16 V",
+                        "count": 7,
+                        "selected": false
+                    },
+                    {
+                        "key": "25 V",
+                        "count": 7,
+                        "selected": false
+                    },
+                    {
+                        "key": "1 kV",
+                        "count": 6,
+                        "selected": false
+                    },
+                    {
+                        "key": "500 V",
+                        "count": 6,
+                        "selected": false
+                    },
+                    {
+                        "key": "450 V",
+                        "count": 5,
+                        "selected": false
+                    },
+                    {
+                        "key": "630 V",
+                        "count": 3,
+                        "selected": false
+                    },
+                    {
+                        "key": "10 V",
+                        "count": 2,
+                        "selected": false
+                    }
+                ]
+            },
+            {
+                "id": 842,
+                "shortname": "case_package",
+                "name": "Case/Package",
+                "buckets": [
+                    {
+                        "key": "0603",
+                        "count": 250,
+                        "selected": false
+                    },
+                    {
+                        "key": "0805",
+                        "count": 187,
+                        "selected": false
+                    },
+                    {
+                        "key": "Radial",
+                        "count": 186,
+                        "selected": false
+                    },
+                    {
+                        "key": "1206",
+                        "count": 154,
+                        "selected": false
+                    },
+                    {
+                        "key": "0402",
+                        "count": 146,
+                        "selected": false
+                    },
+                    {
+                        "key": "0201",
+                        "count": 42,
+                        "selected": false
+                    },
+                    {
+                        "key": "1812",
+                        "count": 30,
+                        "selected": false
+                    },
+                    {
+                        "key": "1210",
+                        "count": 29,
+                        "selected": false
+                    },
+                    {
+                        "key": "1808",
+                        "count": 24,
+                        "selected": false
+                    },
+                    {
+                        "key": "2220",
+                        "count": 10,
+                        "selected": false
+                    },
+                    {
+                        "key": "Axial",
+                        "count": 7,
+                        "selected": false
+                    },
+                    {
+                        "key": "1825",
+                        "count": 3,
+                        "selected": false
+                    },
+                    {
+                        "key": "2225",
+                        "count": 3,
+                        "selected": false
+                    },
+                    {
+                        "key": "0612",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "1111",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "2008",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "2211",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "DIP",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "Molded",
+                        "count": 1,
+                        "selected": false
+                    }
+                ]
+            },
+            {
+                "id": 773,
+                "shortname": "mount",
+                "name": "Mount",
+                "buckets": [
+                    {
+                        "key": "Surface Mount",
+                        "count": 169,
+                        "selected": false
+                    },
+                    {
+                        "key": "PCB, Surface Mount",
+                        "count": 7,
+                        "selected": false
+                    }
+                ]
+            },
+            {
+                "id": 357,
+                "shortname": "dielectric",
+                "name": "Dielectric",
+                "buckets": [
+                    {
+                        "key": "X7R",
+                        "count": 97,
+                        "selected": false
+                    },
+                    {
+                        "key": "C0G",
+                        "count": 61,
+                        "selected": false
+                    },
+                    {
+                        "key": "X8R",
+                        "count": 4,
+                        "selected": false
+                    },
+                    {
+                        "key": "NP0",
+                        "count": 3,
+                        "selected": false
+                    },
+                    {
+                        "key": "U2J",
+                        "count": 2,
+                        "selected": false
+                    }
+                ]
+            },
+            {
+                "id": 342,
+                "shortname": "tolerance",
+                "name": "Tolerance",
+                "buckets": [
+                    {
+                        "key": "10 %",
+                        "count": 89,
+                        "selected": false
+                    },
+                    {
+                        "key": "5 %",
+                        "count": 60,
+                        "selected": false
+                    },
+                    {
+                        "key": "20 %",
+                        "count": 9,
+                        "selected": false
+                    },
+                    {
+                        "key": "1 %",
+                        "count": 8,
+                        "selected": false
+                    },
+                    {
+                        "key": "2 %",
+                        "count": 6,
+                        "selected": false
+                    }
+                ]
+            },
+            {
+                "id": 468,
+                "shortname": "height",
+                "name": "Height",
+                "buckets": [
+                    {
+                        "key": "940 \u00b5m",
+                        "count": 33,
+                        "selected": false
+                    },
+                    {
+                        "key": "780 \u00b5m",
+                        "count": 32,
+                        "selected": false
+                    },
+                    {
+                        "key": "600 \u00b5m",
+                        "count": 26,
+                        "selected": false
+                    },
+                    {
+                        "key": "850 \u00b5m",
+                        "count": 18,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.45 mm",
+                        "count": 16,
+                        "selected": false
+                    },
+                    {
+                        "key": "950 \u00b5m",
+                        "count": 12,
+                        "selected": false
+                    },
+                    {
+                        "key": "900 \u00b5m",
+                        "count": 10,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.25 mm",
+                        "count": 9,
+                        "selected": false
+                    },
+                    {
+                        "key": "800 \u00b5m",
+                        "count": 6,
+                        "selected": false
+                    },
+                    {
+                        "key": "1 mm",
+                        "count": 5,
+                        "selected": false
+                    },
+                    {
+                        "key": "880 \u00b5m",
+                        "count": 5,
+                        "selected": false
+                    },
+                    {
+                        "key": "1.3 mm",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "700 \u00b5m",
+                        "count": 1,
+                        "selected": false
+                    },
+                    {
+                        "key": "750 \u00b5m",
+                        "count": 1,
+                        "selected": false
+                    }
+                ]
+            }
+        ]
+    }
+}

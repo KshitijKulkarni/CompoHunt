@@ -1,0 +1,17 @@
+{
+    "category": "6332",
+    "searchquery": "",
+    "filters": [
+        {
+            "shortname": "capacitance",
+            "buckets": [
+                {
+                    "key": "100 nF"
+                }
+            ]
+        }
+    ],
+    "page": 1,
+    "size": 10,
+    "sort": "relevance"
+}

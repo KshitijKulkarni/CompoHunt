@@ -1,0 +1,35 @@
+[
+    {
+        "id": "547d270e-6fc0-4d80-a111-9a40e1bb5791",
+        "reference": "R1",
+        "value": "3.3k",
+        "Power": "Any",
+        "Tol": "Any",
+        "Desired Package": "0603",
+        "Package": "0603",
+        "MPN": "AC0603JR-073K3L",
+        "Capacitor Type": "Ceramic"
+    },
+    {
+        "id": "af5623c1-7676-4fa2-88a3-48e85f069440",
+        "reference": "C1",
+        "value": "1uF",
+        "Power": "Any",
+        "Tol": "Any",
+        "Desired Package": "0603",
+        "Package": "",
+        "MPN": "",
+        "Capacitor Type": "Ceramic"
+    },
+    {
+        "id": "de81e985-2dd9-4590-9fb5-6949ee502f27",
+        "reference": "D1",
+        "value": "PMEG060V050EPD",
+        "Power": "Any",
+        "Tol": "Any",
+        "Desired Package": "0603",
+        "Package": "",
+        "MPN": "",
+        "Capacitor Type": "Ceramic"
+    }
+]
